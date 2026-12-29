@@ -1,16 +1,14 @@
-## Hi there 👋
+# 🦖 Gadzilla
 
-<!--
-**gadzilla-dev/gadzilla-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```powershell
+PS C:\> Get-Monster -Name Gadzilla
 
-Here are some ideas to get you started:
+Name     : Piet
+Status   : Running (nach dem ersten Kaffee)
+Laune    : Freundlich
+Uptime   : Seit heute früh, gefühlt länger
+Features : Skripte, Tools, Gebrüll
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+PS C:\> Stop-Monster -Name Gadzilla
+Stop-Monster : Zugriff verweigert. Er will nur spielen.
+```
